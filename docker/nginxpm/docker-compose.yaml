@@ -1,0 +1,17 @@
+version: "3.9"
+
+services:
+  nginx_proxy_manager:
+    image: jc21/nginx-proxy-manager:latest
+    container_name: nginx_proxy_manager
+    restart: unless-stopped
+    ports:
+      - "80:80"      # HTTP
+      - "443:443"    # HTTPS
+      - "81:81"      # Admin UI
+    volumes:
+      - ${LOCAL_PATH}/docker/nginxpm/data:/data
+      - ${LOCAL_PATH}/docker/nginxpm/letsencrypt:/etc/letsencrypt
+      - ${LOCAL_PATH}/docker/nginxpm/logs:/var/log/nginx
+    env_file:
+      - ${LOCAL_PATH}/docker/nginxpm/npm.env

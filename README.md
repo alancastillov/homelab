@@ -18,6 +18,7 @@ Documentation for my self-hosted homelab setup focused on family services and me
 - **[Immich](./docker/immich/)** - Family photo management with GPU-accelerated ML
 - **[Beszel](./docker/beszel/)** - System and container monitoring
 - **[Komodo](./docker/komodo/)** - Container orchestration platform
+- **[Nginx Proxy Manager](./docker/nginxpm/)** - Management of reverse proxies, SSL certificates, and access control
 - **Plex** *(in progress)* - Media streaming
 
 ## Architecture Philosophy
